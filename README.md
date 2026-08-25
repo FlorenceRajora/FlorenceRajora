@@ -68,6 +68,8 @@ Tech: Python
 
 📚 Currently Learning
 
+
+```text
 Python
   ↓
 SQL
@@ -79,6 +81,7 @@ Data Analytics
 Machine Learning
   ↓
 Data Science
+```
 
 
 I'm focusing on building strong fundamentals and practical projects while continuing to grow my technical skills.
