@@ -13,10 +13,9 @@ I have hands-on experience in software testing and automation, along with practi
 🎓 MCA Graduate from JECRC University, Jaipur  
 💻 Bachelor's background in Computer Science  
 📊 Building practical projects in Data Analytics and Business Intelligence  
-🐍 Working with Python, Pandas, and SQL  
+🐍 Working with Python, Pandas, Power BI and SQL  
 📈 Exploring data visualization and reporting using Excel and Power BI  
 🧪 Hands-on experience with Playwright and TypeScript automation  
-🌱 Strengthening my knowledge of Statistics, Data Analytics, and Machine Learning  
 🚀 Interested in Data Analytics, Business Intelligence, automation, and problem-solving  
 🎯 Career direction: Data Analyst → Data Scientist
 
@@ -30,11 +29,11 @@ I have hands-on experience in software testing and automation, along with practi
 
 **Data Analytics & Visualization**
 
-`SQL` `Excel` `Power BI` `Pandas` `Statistics`
+`SQL` `Excel` `Power BI` `Pandas` 
 
 **Databases**
 
-`MySQL` `SQLite`
+`SQL` `MySQL`
 
 **Testing & Automation**
 
@@ -130,8 +129,6 @@ My immediate goal is to grow as a Data Analyst, gain practical industry experien
 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/florencerajora/)
 
 🌐 **Portfolio:** [Explore my portfolio](https://florence-portfolio.netlify.app/)
-
-🐙 **GitHub:** [FlorenceRajora](https://github.com/FlorenceRajora)
 
 ---
 
